@@ -1,2 +1,2 @@
 # mano-artefaktai
-mano interaktyvios HTML programėlės
+mano interaktyvios HTML programėlės ir skaičiuotuvai
